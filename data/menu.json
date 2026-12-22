@@ -1,0 +1,284 @@
+{
+  "name": "Awais Media Hub",
+  "version": "1.0.0",
+  "style": "overlay",
+  "transparent": 0,
+  "headline": "MEDIA HUB",
+  "menu": [
+    {
+      "type": "separator",
+      "label": "WATCH"
+    },
+    {
+      "icon": "play-circle",
+      "label": "YouTube",
+      "data": {
+        "name": "YouTube",
+        "version": "1.0.0",
+        "type": "pages",
+        "preload": "none",
+        "pages": [
+          {
+            "items": [
+              {
+                "type": "default",
+                "layout": "0,0,12,2",
+                "color": "msx-glass",
+                "headline": "YouTube",
+                "text": "Open YouTube in the TV's available web player. Playback depends on browser support."
+              },
+              {
+                "type": "button",
+                "layout": "0,2,6,2",
+                "icon": "youtube",
+                "label": "YouTube",
+                "action": "link:https://www.youtube.com/tv"
+              },
+              {
+                "type": "button",
+                "layout": "6,2,6,2",
+                "icon": "web-asset",
+                "label": "YouTube website",
+                "action": "link:https://www.youtube.com"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "icon": "movie",
+      "label": "Movies & Series",
+      "data": {
+        "name": "Movies & Series",
+        "version": "1.0.0",
+        "type": "pages",
+        "preload": "none",
+        "pages": [
+          {
+            "items": [
+              {
+                "type": "default",
+                "layout": "0,0,12,2",
+                "color": "msx-glass",
+                "headline": "Movies & Series",
+                "text": "Choose a streaming service you already use. Availability and playback depend on the TV browser."
+              },
+              {
+                "type": "button",
+                "layout": "0,2,6,2",
+                "icon": "play-circle",
+                "label": "Plex",
+                "action": "link:https://app.plex.tv/"
+              },
+              {
+                "type": "button",
+                "layout": "6,2,6,2",
+                "icon": "video-library",
+                "label": "Internet Archive",
+                "action": "link:https://archive.org/details/movies"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "icon": "live-tv",
+      "label": "Live TV & IPTV",
+      "data": {
+        "name": "Live TV & IPTV",
+        "version": "1.0.0",
+        "type": "pages",
+        "preload": "none",
+        "pages": [
+          {
+            "items": [
+              {
+                "type": "default",
+                "layout": "0,0,12,2",
+                "color": "msx-glass",
+                "headline": "Live TV & IPTV",
+                "text": "This is a launcher page, not a channel subscription. Add only playlists you own or are authorised to use."
+              },
+              {
+                "type": "button",
+                "layout": "0,2,6,2",
+                "icon": "live-tv",
+                "label": "Pluto TV",
+                "action": "link:https://pluto.tv/"
+              },
+              {
+                "type": "button",
+                "layout": "6,2,6,2",
+                "icon": "video-library",
+                "label": "Tubi",
+                "action": "link:https://tubitv.com/"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "separator",
+      "label": "LISTEN"
+    },
+    {
+      "icon": "music-note",
+      "label": "Music & Radio",
+      "data": {
+        "name": "Music & Radio",
+        "version": "1.0.0",
+        "type": "pages",
+        "preload": "none",
+        "pages": [
+          {
+            "items": [
+              {
+                "type": "default",
+                "layout": "0,0,12,2",
+                "color": "msx-glass",
+                "headline": "Music & Radio",
+                "text": "Open music and radio services. Some services may require a newer browser or sign-in."
+              },
+              {
+                "type": "button",
+                "layout": "0,2,6,2",
+                "icon": "music-note",
+                "label": "YouTube Music",
+                "action": "link:https://music.youtube.com/"
+              },
+              {
+                "type": "button",
+                "layout": "6,2,6,2",
+                "icon": "radio",
+                "label": "Radio Garden",
+                "action": "link:https://radio.garden/"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "separator",
+      "label": "EXPLORE"
+    },
+    {
+      "icon": "web-asset",
+      "label": "Web & Search",
+      "data": {
+        "name": "Web & Search",
+        "version": "1.0.0",
+        "type": "pages",
+        "preload": "none",
+        "pages": [
+          {
+            "items": [
+              {
+                "type": "default",
+                "layout": "0,0,12,2",
+                "color": "msx-glass",
+                "headline": "Web & Search",
+                "text": "Simple web shortcuts. The TV has Android 5.1.1 and limited memory, so heavy websites may be slow."
+              },
+              {
+                "type": "button",
+                "layout": "0,2,6,2",
+                "icon": "search",
+                "label": "Google",
+                "action": "link:https://www.google.com/"
+              },
+              {
+                "type": "button",
+                "layout": "6,2,6,2",
+                "icon": "book",
+                "label": "Wikipedia",
+                "action": "link:https://www.wikipedia.org/"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "icon": "image",
+      "label": "Photos & USB",
+      "data": {
+        "name": "Photos & USB",
+        "version": "1.0.0",
+        "type": "pages",
+        "preload": "none",
+        "pages": [
+          {
+            "items": [
+              {
+                "type": "default",
+                "layout": "0,0,12,2",
+                "color": "msx-glass",
+                "headline": "Photos & USB",
+                "text": "Use the TV's built-in file browser or media player for files on a USB drive. MSX itself does not browse USB storage directly."
+              },
+              {
+                "type": "button",
+                "layout": "0,2,6,2",
+                "icon": "info",
+                "label": "Media Station X guide",
+                "action": "link:https://msx.benzac.de/info/"
+              },
+              {
+                "type": "button",
+                "layout": "6,2,6,2",
+                "icon": "apps",
+                "label": "MSX examples",
+                "action": "link:https://msx.benzac.de/info/?tab=Demo"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "separator",
+      "label": "TOOLS"
+    },
+    {
+      "icon": "settings",
+      "label": "TV & MSX Help",
+      "data": {
+        "name": "TV & MSX Help",
+        "version": "1.0.0",
+        "type": "pages",
+        "preload": "none",
+        "pages": [
+          {
+            "items": [
+              {
+                "type": "default",
+                "layout": "0,0,12,2",
+                "color": "msx-glass",
+                "headline": "TV & MSX Help",
+                "text": "Helpful reference pages for configuring this portal and understanding what MSX can do."
+              },
+              {
+                "type": "button",
+                "layout": "0,2,6,2",
+                "icon": "info",
+                "label": "MSX Quick Start",
+                "action": "link:https://msx.benzac.de/info/?tab=QuickStartGuide"
+              },
+              {
+                "type": "button",
+                "layout": "6,2,6,2",
+                "icon": "code",
+                "label": "MSX JSON API",
+                "action": "link:https://msx.benzac.de/wiki/"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
